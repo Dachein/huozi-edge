@@ -1,0 +1,28 @@
+{
+  "name": "huozi-edge",
+  "version": "0.1.0",
+  "description": "Self-hosted Markdown & HTML publishing on the edge. Deploy to Cloudflare Workers or Tencent EdgeOne.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev:cf": "wrangler dev",
+    "deploy:cf": "wrangler deploy",
+    "dev:eo": "echo 'EdgeOne dev not yet supported'"
+  },
+  "keywords": [
+    "markdown",
+    "publishing",
+    "edge",
+    "cloudflare-workers",
+    "edgeone",
+    "huozi"
+  ],
+  "author": "Dachein",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260414.1",
+    "@types/node": "^20",
+    "typescript": "^5",
+    "wrangler": "^4.82.2"
+  }
+}
