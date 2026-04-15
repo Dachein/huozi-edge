@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api" }
+  ],
+  "env": {
+    "NAMESPACE": "default",
+    "SITE_URL": "https://your-project.vercel.app"
+  }
+}

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 (2026-04-14)
+
+### Features
+
+- Vercel KV adapter + Edge Function entry point
+- One-click deploy buttons for Cloudflare Workers and Vercel
+- `vercel.json` configuration for Vercel deployments
+- Updated README with 3-platform deployment guide
+
 ## 0.1.0 (2026-04-14)
 
 Initial release.

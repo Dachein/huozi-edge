@@ -4,11 +4,9 @@ compatibility_date = "2025-04-01"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
-NAMESPACE = "default"
-SITE_URL = "https://your-worker.workers.dev"
-# API_KEY should be set via `wrangler secret put API_KEY`
+NAMESPACE = "demo"
+SITE_URL = "https://huozi-edge.dachein-x.workers.dev"
 
 [[kv_namespaces]]
 binding = "HUOZI_KV"
-id = "your-kv-namespace-id"
-# Create with: wrangler kv namespace create HUOZI_KV
+id = "2a39a02a9e79469c9e34e17082dbe62d"
